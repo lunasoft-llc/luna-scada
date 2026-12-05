@@ -10,7 +10,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/lunasoft-llc/luna-scada/releases/download/v1.0.15/LunaScada-v1.0.15-Setup.exe"><strong>Download v1.0.15</strong></a> ·
+    <a href="https://github.com/lunasoft-llc/luna-scada/releases/download/v1.0.16/LunaScada-v1.0.16-Setup.exe"><strong>Download v1.0.16</strong></a> ·
     <a href="https://lunasoft.az/en/products/luna-scada">Product page</a> ·
     <a href="#features">Features</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
@@ -59,7 +59,8 @@
 
 - Database snapshots with integrity checks and an off-device copy.
 - Configuration export and import between systems, and a support bundle for diagnostics.
-- **Update check** that announces new versions, and optional anonymous usage statistics that you can turn off in the settings.
+- **Update check** that announces new versions.
+- **Anonymous usage statistics** sent to LUNASOFT: which pages are used, session length, version, operating system and unexpected errors. Tag names, addresses, values, IP addresses, file paths, user names and license keys are never sent.
 
 > [!IMPORTANT]
 > Luna SCADA is not a safety system. Emergency stops, interlocks, trips and protection must run in certified PLCs, safety PLCs, relays or hardwired circuits, never in SCADA.
@@ -75,7 +76,7 @@
 
 ## Install
 
-1. Download [`LunaScada-v1.0.15-Setup.exe`](https://github.com/lunasoft-llc/luna-scada/releases/download/v1.0.15/LunaScada-v1.0.15-Setup.exe) and run it.
+1. Download [`LunaScada-v1.0.16-Setup.exe`](https://github.com/lunasoft-llc/luna-scada/releases/download/v1.0.16/LunaScada-v1.0.16-Setup.exe) and run it.
 2. Choose the database (**SQLite**, or **PostgreSQL** with a connection string) and the HTTP port (default `5000`).
 3. Open `http://localhost:5000`, sign in as `admin` / `admin` and set a new password.
 4. Activate a license in *System → License*. A free license is available there.
@@ -97,7 +98,7 @@ Luna SCADA runs as a tray application.
 Every release includes `checksums.txt`. In PowerShell:
 
 ```powershell
-Get-FileHash .\LunaScada-v1.0.15-Setup.exe -Algorithm SHA256
+Get-FileHash .\LunaScada-v1.0.16-Setup.exe -Algorithm SHA256
 ```
 
 Compare the hash with the entry in `checksums.txt`. The installer is not code-signed yet, so Windows SmartScreen may warn before it runs.

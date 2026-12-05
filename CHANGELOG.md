@@ -5,6 +5,14 @@ All notable changes to Luna SCADA are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.16] - 2026-12-06
+
+### Changed
+
+- Anonymous usage statistics are always sent. The statistics section is removed from the settings page, and an opt-out saved by an earlier version no longer applies. Tag names, addresses, values, IP addresses, file paths, user names and license keys are still never sent.
+
+---
+
 ## [1.0.15] - 2026-12-06
 
 ### Fixed
