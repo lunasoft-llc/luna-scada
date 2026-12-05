@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" role="img" aria-label="Luna SCADA architecture: field devices over Modbus, OPC UA, IEC 104 and MQTT feed edge nodes or a standalone system; edge nodes forward data over LunaLink to a master that serves the browser HMI, alarms and history">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="520" rx="20" fill="#0b0f19"/>
+  <g font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif">
+    <!-- Field -->
+    <text x="60" y="56" font-size="15" font-weight="600" letter-spacing="2" fill="#64748b">FIELD DEVICES</text>
+    <g font-size="17" fill="#e2e8f0">
+      <rect x="60" y="76" width="240" height="64" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="80" y="104" font-weight="600">PLCs and RTUs</text>
+      <text x="80" y="126" font-size="14" fill="#94a3b8">Modbus TCP / RTU · IEC 60870-5-104</text>
+      <rect x="60" y="156" width="240" height="64" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="80" y="184" font-weight="600">OPC UA servers</text>
+      <text x="80" y="206" font-size="14" fill="#94a3b8">Subscriptions and writes</text>
+      <rect x="60" y="236" width="240" height="64" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="80" y="264" font-weight="600">IoT devices</text>
+      <text x="80" y="286" font-size="14" fill="#94a3b8">MQTT · Webhook</text>
+      <rect x="60" y="316" width="240" height="64" rx="12" fill="#111827" stroke="#263043"/>
+      <text x="80" y="344" font-weight="600">Meters and sensors</text>
+      <text x="80" y="366" font-size="14" fill="#94a3b8">Serial buses on the edge node</text>
+    </g>
+
+    <!-- Edge -->
+    <text x="420" y="56" font-size="15" font-weight="600" letter-spacing="2" fill="#64748b">EDGE NODE · STANDALONE</text>
+    <rect x="420" y="76" width="320" height="304" rx="14" fill="#111827" stroke="#3b82f6" stroke-width="1.5"/>
+    <g font-size="16" fill="#e2e8f0">
+      <text x="444" y="110" font-size="19" font-weight="700" fill="#f8fafc">Luna SCADA</text>
+      <text x="444" y="134" font-size="14" fill="#94a3b8">Raspberry Pi, Orange Pi or a Windows PC</text>
+      <rect x="444" y="152" width="272" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="462" y="178">Drivers: one loop per device</text>
+      <rect x="444" y="202" width="272" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="462" y="228">Tag engine · formulas · logic</text>
+      <rect x="444" y="252" width="272" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="462" y="278">Alarms · local SQLite historian</text>
+      <rect x="444" y="302" width="272" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="462" y="328">Store-and-forward buffer</text>
+    </g>
+
+    <!-- Master -->
+    <text x="860" y="56" font-size="15" font-weight="600" letter-spacing="2" fill="#64748b">MASTER</text>
+    <rect x="860" y="76" width="360" height="304" rx="14" fill="#111827" stroke="#3b82f6" stroke-width="1.5"/>
+    <g font-size="16" fill="#e2e8f0">
+      <text x="884" y="110" font-size="19" font-weight="700" fill="#f8fafc">Luna SCADA master</text>
+      <text x="884" y="134" font-size="14" fill="#94a3b8">PostgreSQL / TimescaleDB or SQLite</text>
+      <rect x="884" y="152" width="312" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="902" y="178">Fleet view of every node</text>
+      <rect x="884" y="202" width="312" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="902" y="228">Alarm journal · acknowledgement</text>
+      <rect x="884" y="252" width="312" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="902" y="278">History, trends and exports</text>
+      <rect x="884" y="302" width="312" height="40" rx="10" fill="#161e2e" stroke="#2b3547"/>
+      <text x="902" y="328">Audit log · roles · approvals</text>
+    </g>
+
+    <!-- Browser -->
+    <rect x="860" y="420" width="360" height="64" rx="12" fill="#111827" stroke="#263043"/>
+    <text x="884" y="448" font-size="17" font-weight="600" fill="#e2e8f0">Browser HMI</text>
+    <text x="884" y="470" font-size="14" fill="#94a3b8">Operators and engineers, live over SignalR</text>
+
+    <!-- Arrows -->
+    <g stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M300 108H410"/>
+      <path d="M300 188H410"/>
+      <path d="M300 268H410"/>
+      <path d="M300 348H410"/>
+      <path d="M740 228H850"/>
+      <path d="M1040 380V410"/>
+    </g>
+    <text x="795" y="214" font-size="15" font-weight="600" text-anchor="middle" fill="#3b82f6">LunaLink</text>
+    <text x="795" y="252" font-size="13" text-anchor="middle" fill="#94a3b8">no loss on</text>
+    <text x="795" y="270" font-size="13" text-anchor="middle" fill="#94a3b8">link drops</text>
+  </g>
+</svg>

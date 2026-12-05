@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/lunasoft-llc/luna-scada/security/advisories/new
+    about: Please report security problems privately, not as an issue.
+  - name: Licensing and sales
+    url: https://lunasoft.az/en/products/luna-scada
+    about: Licenses, packages and commercial support.

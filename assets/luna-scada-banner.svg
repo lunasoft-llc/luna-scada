@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Luna SCADA: industrial monitoring, alarms and supervisory control by LUNASOFT">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1a2233" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0f19" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#0b0f19" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0b0f19" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="20" fill="#0b0f19"/>
+  <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#fade)"/>
+  <rect x="0" y="0" width="8" height="360" rx="4" fill="#3b82f6"/>
+
+  <g font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="72" y="98" font-size="17" font-weight="600" letter-spacing="3" fill="#3b82f6">LUNASOFT INDUSTRIAL SYSTEMS</text>
+    <text x="70" y="168" font-size="72" font-weight="700" fill="#f8fafc">Luna SCADA</text>
+    <text x="72" y="214" font-size="26" fill="#cbd5e1">Monitoring · Alarms · History · HMI</text>
+
+    <g font-size="17" fill="#e2e8f0">
+      <rect x="72" y="250" width="92" height="38" rx="19" fill="#161e2e" stroke="#2b3547"/>
+      <text x="118" y="275" text-anchor="middle">Modbus</text>
+      <rect x="176" y="250" width="96" height="38" rx="19" fill="#161e2e" stroke="#2b3547"/>
+      <text x="224" y="275" text-anchor="middle">OPC UA</text>
+      <rect x="284" y="250" width="100" height="38" rx="19" fill="#161e2e" stroke="#2b3547"/>
+      <text x="334" y="275" text-anchor="middle">IEC 104</text>
+      <rect x="396" y="250" width="80" height="38" rx="19" fill="#161e2e" stroke="#2b3547"/>
+      <text x="436" y="275" text-anchor="middle">MQTT</text>
+      <rect x="488" y="250" width="104" height="38" rx="19" fill="#161e2e" stroke="#2b3547"/>
+      <text x="540" y="275" text-anchor="middle">LunaLink</text>
+    </g>
+  </g>
+
+  <g font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="18">
+    <rect x="780" y="56" width="440" height="248" rx="14" fill="#111827" stroke="#263043"/>
+    <text x="808" y="96" fill="#64748b" font-size="15" letter-spacing="1">TAG</text>
+    <text x="1010" y="96" fill="#64748b" font-size="15" letter-spacing="1">VALUE</text>
+    <text x="1120" y="96" fill="#64748b" font-size="15" letter-spacing="1">STATE</text>
+    <line x1="808" y1="110" x2="1192" y2="110" stroke="#263043"/>
+
+    <text x="808" y="146" fill="#e2e8f0">pump1.flow</text>
+    <text x="1010" y="146" fill="#f8fafc">42.7 m³/h</text>
+    <circle cx="1130" cy="140" r="6" fill="#22c55e"/>
+
+    <text x="808" y="184" fill="#e2e8f0">tank2.level</text>
+    <text x="1010" y="184" fill="#f8fafc">91.3 %</text>
+    <circle cx="1130" cy="178" r="6" fill="#f59e0b"/>
+
+    <text x="808" y="222" fill="#e2e8f0">feeder3.amps</text>
+    <text x="1010" y="222" fill="#f8fafc">318 A</text>
+    <circle cx="1130" cy="216" r="6" fill="#22c55e"/>
+
+    <text x="808" y="260" fill="#e2e8f0">node-baku.link</text>
+    <text x="1010" y="260" fill="#f8fafc">online</text>
+    <circle cx="1130" cy="254" r="6" fill="#3b82f6"/>
+
+    <polyline points="808,286 860,280 912,284 964,274 1016,278 1068,268 1120,272 1192,262" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.7"/>
+  </g>
+</svg>

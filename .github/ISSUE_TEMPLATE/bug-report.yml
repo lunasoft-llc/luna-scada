@@ -1,0 +1,71 @@
+name: Bug report
+description: Something in Luna SCADA does not work as expected
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please report security vulnerabilities privately instead (see SECURITY.md).
+        Never paste passwords, license keys, connection strings or the addresses of production equipment.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The device or protocol involved, the configuration and the steps that show the problem.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Luna SCADA version
+      description: Shown on the About page.
+      placeholder: "1.0.14"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Role
+      options:
+        - Standalone
+        - Edge node
+        - Master
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options:
+        - SQLite
+        - PostgreSQL / TimescaleDB
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      multiple: true
+      options:
+        - Drivers (Modbus, OPC UA, IEC 104, MQTT, webhook)
+        - Tags and history
+        - Alarms
+        - HMI designer
+        - Logic (ladder, FBD, scripts)
+        - Nodes and LunaLink
+        - Users, roles and audit
+        - Installer and updates
+        - Licensing
+        - Other
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: The relevant lines from %LOCALAPPDATA%\LunaScada\logs. Remove any secrets first.
+      render: text
