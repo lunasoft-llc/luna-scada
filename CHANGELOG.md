@@ -5,6 +5,14 @@ All notable changes to Luna SCADA are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.17] - 2026-12-06
+
+### Fixed
+
+- The tray icon shows the Luna SCADA logo again instead of an empty icon. The installed application looked for the icon in a temporary folder and for the embedded icon under the wrong resource ID.
+
+---
+
 ## [1.0.16] - 2026-12-06
 
 ### Changed

@@ -10,7 +10,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/lunasoft-llc/luna-scada/releases/download/v1.0.16/LunaScada-v1.0.16-Setup.exe"><strong>Download v1.0.16</strong></a> ·
+    <a href="https://github.com/lunasoft-llc/luna-scada/releases/download/v1.0.17/LunaScada-v1.0.17-Setup.exe"><strong>Download v1.0.17</strong></a> ·
     <a href="https://lunasoft.az/en/products/luna-scada">Product page</a> ·
     <a href="#features">Features</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
@@ -76,7 +76,7 @@
 
 ## Install
 
-1. Download [`LunaScada-v1.0.16-Setup.exe`](https://github.com/lunasoft-llc/luna-scada/releases/download/v1.0.16/LunaScada-v1.0.16-Setup.exe) and run it.
+1. Download [`LunaScada-v1.0.17-Setup.exe`](https://github.com/lunasoft-llc/luna-scada/releases/download/v1.0.17/LunaScada-v1.0.17-Setup.exe) and run it.
 2. Choose the database (**SQLite**, or **PostgreSQL** with a connection string) and the HTTP port (default `5000`).
 3. Open `http://localhost:5000`, sign in as `admin` / `admin` and set a new password.
 4. Activate a license in *System → License*. A free license is available there.
@@ -98,7 +98,7 @@ Luna SCADA runs as a tray application.
 Every release includes `checksums.txt`. In PowerShell:
 
 ```powershell
-Get-FileHash .\LunaScada-v1.0.16-Setup.exe -Algorithm SHA256
+Get-FileHash .\LunaScada-v1.0.17-Setup.exe -Algorithm SHA256
 ```
 
 Compare the hash with the entry in `checksums.txt`. The installer is not code-signed yet, so Windows SmartScreen may warn before it runs.
